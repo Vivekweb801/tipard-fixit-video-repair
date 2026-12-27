@@ -62,3 +62,4 @@ Learn the sample video workflow before your first real emergency. Have one healt
 Tipard Fixit Video Repair is a product of Tipard Studio. Windows is a trademark of Microsoft Corporation. Camera and codec names referenced here belong to their respective owners. Repair results vary with file damage, so keep your originals.
 
 <!-- m:57c1801eef -->
+
